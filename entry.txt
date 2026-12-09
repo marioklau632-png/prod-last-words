@@ -1,0 +1,1 @@
+The change is tiny, the tests are green, and I already told the client it's live — deploying to prod at 4:59 on a Friday.
